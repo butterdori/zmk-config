@@ -67,7 +67,7 @@
             #binding-cells = <0>;
             wait-ms = <15>;
             tap-ms = <15>;
-            bindings = <&kp NUMBER_0 &kp NUMBER_0 &kp NUMBER_0>;
+            bindings = <&kp KP_N0 &kp KP_N0 &kp KP_N0>;
         };
         prts: parentheses {
             compatible = "zmk,behavior-macro";
@@ -103,11 +103,11 @@
         compatible = "zmk,keymap";
         calc_layer {
             bindings = <
-                &none                      &fn_key FN F19 &kp ASTERISK   &kp SLASH       &mt ESC BACKSPACE
-                &none                      &kp NUMBER_7   &kp NUMBER_8   &kp NUMBER_9    &kp PLUS
-                &none                      &kp NUMBER_4   &kp NUMBER_5   &kp NUMBER_6    &kp MINUS
-                &mt LC(LA(LS(E))) C_MUTE   &kp NUMBER_1   &kp NUMBER_2   &kp NUMBER_3    &kp ENTER
-                &td0                       &kp NUMBER_0   &triple_zero   &mt COMMA DOT   &kp ENTER
+                &none                      &fn_key FN F19 &kp KP_MULTIPLY   &kp KP_DIVIDE       &mt ESC BACKSPACE
+                &none                      &kp KP_N7   &kp KP_N8   &kp KP_N9    &kp KP_PLUS
+                &none                      &kp KP_N4   &kp KP_N5   &kp KP_N6    &kp KP_MINUS
+                &mt LC(LA(LS(E))) C_MUTE   &kp KP_N1   &kp KP_N2   &kp KP_N3    &kp KP_ENTER
+                &td0                       &kp KP_N0   &triple_zero   &mt COMMA KP_DOT   &kp KP_ENTER
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
@@ -157,7 +157,7 @@
                 &trans   &bt BT_NXT   &bt BT_PRV   &bt BT_CLR    &trans
                 &trans   &to RGB_BT   &to ORTHO_L  &trans        &trans
                 &trans   &to CALC     &to APPS     &to GAME      &trans
-                &trans   &rgb_ug RGB_TOG &trans    &trans        &trans
+                &trans   &rgb_ug RGB_TOG &kp KP_NUMLOCK &trans    &trans
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
